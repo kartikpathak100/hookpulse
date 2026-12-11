@@ -1,0 +1,27 @@
+[project]
+name = "hookpulse"
+version = "0.1.0"
+description = "On-device AI Hook, Pacing & Retention Studio for creators and founders."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.28.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.flet]
+org = "com.ascent.hookpulse"
+product = "HookPulse"
+company = "Ascent"
+copyright = "Copyright (c) 2026 Kartik Pathak (Ascent)"
+
+[tool.flet.app]
+path = "src"
